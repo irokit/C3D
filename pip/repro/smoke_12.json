@@ -1,0 +1,62 @@
+[
+ {
+  "question_id": 130419000,
+  "question": "How many bushes is she standing by?",
+  "image_name": "COCO_val2014_000000130419.jpg"
+ },
+ {
+  "question_id": 118113000,
+  "question": "Is it dark?",
+  "image_name": "COCO_val2014_000000118113.jpg"
+ },
+ {
+  "question_id": 106053000,
+  "question": "Do these slices match up?",
+  "image_name": "COCO_val2014_000000106053.jpg"
+ },
+ {
+  "question_id": 119748000,
+  "question": "What color light is lit on the traffic light?",
+  "image_name": "COCO_val2014_000000119748.jpg"
+ },
+ {
+  "question_id": 128756000,
+  "question": "How many girls are in the photo?",
+  "image_name": "COCO_val2014_000000128756.jpg"
+ },
+ {
+  "question_id": 478380000,
+  "question": "What would happen if the driver pressed the accelerator?",
+  "image_name": "COCO_val2014_000000478380.jpg"
+ },
+ {
+  "question_id": 369460000,
+  "question": "What is the woman doing?",
+  "image_name": "COCO_val2014_000000369460.jpg"
+ },
+ {
+  "question_id": 284542000,
+  "question": "What brand of sneakers is the woman wearing?",
+  "image_name": "COCO_val2014_000000284542.jpg"
+ },
+ {
+  "question_id": 166392000,
+  "question": "Are any hands touching the skateboard?",
+  "image_name": "COCO_val2014_000000166392.jpg"
+ },
+ {
+  "question_id": 557114000,
+  "question": "How many animals?",
+  "image_name": "COCO_val2014_000000557114.jpg"
+ },
+ {
+  "question_id": 79213000,
+  "question": "Does the man have a guitar?",
+  "image_name": "COCO_val2014_000000079213.jpg"
+ },
+ {
+  "question_id": 290234000,
+  "question": "What is he holding?",
+  "image_name": "COCO_val2014_000000290234.jpg"
+ }
+]

@@ -1,0 +1,16 @@
+# Heavy data, model weights, generated artifacts, environments, caches
+huggingface_model/
+image_dir/
+pip/output_dir/
+pip/image_dir/
+pip/.venv/
+.uv_cache/
+.tmp/
+hf/
+*.log
+*.pyc
+__pycache__/
+uv_cache/
+
+.pip-git-backup/
+pip/.git-legacy-backup/
